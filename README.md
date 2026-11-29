@@ -58,7 +58,7 @@ Frameworks and runtimes designed for deploying models on edge devices.
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - Native C++ LLM inference engine for Apple silicon Macs using hand-written Metal kernels and the Apple Neural Engine (no MLX or llama.cpp runtime), with OpenAI- and Anthropic-compatible APIs.
 * [Desert Ant Labs](https://github.com/Desert-Ant-Labs/desert-ant-core) - Small task models (speech recognition, PII redaction, moderation, language ID) behind one SDK for Swift, Kotlin and JavaScript.
 * [FRACTAL](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace) - Source-available non-commercial framework for thermal-gated Android edge training and pipeline-sliced inference, using 64-element micro-block INT4 quantization (7.1x wire reduction) and ExecuTorch partitioning.
-* [Pronunciada](https://github.com/moglearn/pronunciada) - On-device pronunciation assessment in 10 languages: scores each sound, word and sentence of a learner's recording on CPU with ONNX Runtime and a 71 MB model, about 40 ms per sentence on a laptop.
+* [Pronunciada](https://github.com/moglearn/pronunciada) - On-device pronunciation assessment in 10 languages: scores each sound, word and sentence of a learner's recording on CPU with ONNX Runtime and a 52 MB model, about 60 ms per sentence on a laptop.
 
 <!-- ############################################################################# -->
 
