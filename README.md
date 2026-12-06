@@ -58,6 +58,7 @@ Frameworks and runtimes designed for deploying models on edge devices.
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - Native C++ LLM inference engine for Apple silicon Macs using hand-written Metal kernels and the Apple Neural Engine (no MLX or llama.cpp runtime), with OpenAI- and Anthropic-compatible APIs.
 * [Desert Ant Labs](https://github.com/Desert-Ant-Labs/desert-ant-core) - Small task models (speech recognition, PII redaction, moderation, language ID) behind one SDK for Swift, Kotlin and JavaScript.
 * [FRACTAL](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace) - Source-available non-commercial framework for thermal-gated Android edge training and pipeline-sliced inference, using 64-element micro-block INT4 quantization (7.1x wire reduction) and ExecuTorch partitioning.
+* [EmbeddingGemma 2 for Core ML](https://github.com/Delavalom/embeddinggemma-coreml) - Unofficial Core ML conversion of Google's EmbeddingGemma 2 (text and image embeddings) for the Apple Neural Engine, with a Swift package for on-device search on iOS and macOS.
 
 <!-- ############################################################################# -->
 
