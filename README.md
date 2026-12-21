@@ -58,6 +58,7 @@ Frameworks and runtimes designed for deploying models on edge devices.
 * [Kapitsa](https://github.com/nace-ai/kapitsa) - Native C++ LLM inference engine for Apple silicon Macs using hand-written Metal kernels and the Apple Neural Engine (no MLX or llama.cpp runtime), with OpenAI- and Anthropic-compatible APIs.
 * [Desert Ant Labs](https://github.com/Desert-Ant-Labs/desert-ant-core) - Small task models (speech recognition, PII redaction, moderation, language ID) behind one SDK for Swift, Kotlin and JavaScript.
 * [FRACTAL](https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace) - Source-available non-commercial framework for thermal-gated Android edge training and pipeline-sliced inference, using 64-element micro-block INT4 quantization (7.1x wire reduction) and ExecuTorch partitioning.
+- [roro-ondevice-anime](https://github.com/R1997h1a17/roro-ondevice-anime) - Experimental on-device anime generation core for Snapdragon/Adreno: NCNN Vulkan + ONNX Runtime diffusion keyframes with procedural GLES animation, Apache-2.0.
 
 <!-- ############################################################################# -->
 
